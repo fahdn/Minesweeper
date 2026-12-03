@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\bin\Debug\Minesweeper.exe.config
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\bin\Debug\Minesweeper.exe
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\bin\Debug\Minesweeper.pdb
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.Properties.Resources.resources
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.exe
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.pdb
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.frmMain.resources
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\bin\Debug\Minesweeper.exe.manifest
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\bin\Debug\Minesweeper.application
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.exe.manifest
+C:\Users\USER\source\repos\Minesweeper\Minesweeper\obj\Debug\Minesweeper.application

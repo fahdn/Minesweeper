@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Minesweeper.exe" version="1.0.0.0" publicKeyToken="4e741ed4fa7be55c" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Minesweeper" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Minesweeper.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="AxInterop.WMPLib.dll" size="53760">
+      <assemblyIdentity name="AxInterop.WMPLib" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>VmvSq6FszNWuNdoeKJvm71J7J0Bhzi+yLs6CB+mHjsY=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.WMPLib.dll" size="330752">
+      <assemblyIdentity name="Interop.WMPLib" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>rFpPGf7NrbIYkPq4eDONtEAwJIg808pvdgQnVMu6hXg=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Minesweeper.exe" size="1735640">
+      <assemblyIdentity name="Minesweeper" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>nIRANbaQBY8zZCNkNmx1XMjC70Eopyr71lWXuadNcB4=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Assets\Bomb.png" size="5018">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>EA8Xseht/4kf0iKzGdV6uwv4duPVpug4iSBo/QvrsiU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Assets\bomb_sfx.wav" size="1428558">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>OdKLuWQCRJzDtSmb2Kc80ZMx9yyZEGrMfOhP9AyIFJM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Assets\flag_sfx.wav" size="88900">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>koLTLQE7EAgMhOlTcSlL8ola5oPbT3LitCD6Ib84CRs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Minesweeper.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=DESKTOP-IV509ML\Fahd" issuerKeyHash="a8b6fffa99cb5ab9b9b6b2ce6f00e54aa0bbd8c9" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>MW8XP6isLRDpMGiaKU3U5/NlgFe5nOA/FdIjzgL7oww=</DigestValue></Reference></SignedInfo><SignatureValue>JqV9FiVQ8hGt5Hjw5UhDoGKJxWwy8Oa1n/Dm9JbrGu9zQ0OmrRKK0bNJKskm/e+O5Ee6Ml7qWfEhiLamC7tyDF5xMWUU6GTmAXu5mG2gJihJO6CARFhl6RjCvSp8HSiR3zqlKujQNg9ShBgE1Y678wuYFVHcUzkPMclq0/iwLWw=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>zve+8QB1K1V4Ll0uyHhExWAfRCaOaA42bzZadUq+UaS2yUzWcxc6T1wF+qNrTDFQH/q5FtnP99SCJhhINWukQ2gmijizaxH9s0JMa4nMhx8TT+xw6MN82obP/Ndnm0Opp983WbHHSi+XUoxg42t3+cYYdRiwQnnBnt6dXAeWtXE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="0ca3fb02ce23d2153fe09cb9578065f3e7d44d299a6830e9102daca83f176f31" Description="" Url=""><as:assemblyIdentity name="Minesweeper.exe" version="1.0.0.0" publicKeyToken="4e741ed4fa7be55c" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DESKTOP-IV509ML\Fahd</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>LbqeKUMTd9e/gOtlTupkDAKhCQZp6cVhTkI9qaLR3Yg=</DigestValue></Reference></SignedInfo><SignatureValue>qwF4muuOB0eEyaCAnPQlFA1swxl3vs+XN/llUg6ipFwzBm+ni4P6vEGQFHK6dzksJHodMpRCLoz3oDa1z/s2bbrJhmUGNuUIAJWxIlP7mtcmbpJP1XS58N9Gcq86KgojF6LK4YBLIG5fi2hebaVN+Fdl7/+Sm3UiFu9fcXBVW0Q=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>zve+8QB1K1V4Ll0uyHhExWAfRCaOaA42bzZadUq+UaS2yUzWcxc6T1wF+qNrTDFQH/q5FtnP99SCJhhINWukQ2gmijizaxH9s0JMa4nMhx8TT+xw6MN82obP/Ndnm0Opp983WbHHSi+XUoxg42t3+cYYdRiwQnnBnt6dXAeWtXE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB6TCCAVKgAwIBAgIQEEVYPKHtioVLj2Ps4HOJlzANBgkqhkiG9w0BAQsFADAzMTEwLwYDVQQDHigARABFAFMASwBUAE8AUAAtAEkAVgA1ADAAOQBNAEwAXABGAGEAaABkMB4XDTI1MDkyMTEzMjEzNloXDTI2MDkyMTE5MjEzNlowMzExMC8GA1UEAx4oAEQARQBTAEsAVABPAFAALQBJAFYANQAwADkATQBMAFwARgBhAGgAZDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAzve+8QB1K1V4Ll0uyHhExWAfRCaOaA42bzZadUq+UaS2yUzWcxc6T1wF+qNrTDFQH/q5FtnP99SCJhhINWukQ2gmijizaxH9s0JMa4nMhx8TT+xw6MN82obP/Ndnm0Opp983WbHHSi+XUoxg42t3+cYYdRiwQnnBnt6dXAeWtXECAwEAATANBgkqhkiG9w0BAQsFAAOBgQCuXnXVJGPaNlrEkI433JMidGF6LCcwoLu9sDDGZijcl10v/EJvkINh91uKQeuzvDt9lRsxbYpt58o9iIwXngddRBErn5M8QAxU0pq0YTxpVNW2AMHh3kVie4pjR8x1PGO/ZTCZl6i2+ZgWljFKGL22dan4xcSCVKHayyalfUbUJg==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
